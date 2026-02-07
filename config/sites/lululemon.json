@@ -1,0 +1,39 @@
+{
+  "site_id": "lululemon",
+  "display_name": "Lululemon",
+  "brand": "lululemon",
+  "base_url": "https://shop.lululemon.com",
+  "list": {
+    "url": "https://shop.lululemon.com/c/women-we-made-too-much/n16o10z8mhd",
+    "selectors": {
+      "product_container": "div.product-tile",
+      "link": "a.link",
+      "name": "h3.product-tile__product-name",
+      "price": "span.price"
+    },
+    "fallback_click_selectors": [
+      "a[href*='women-we-made-too-much'][href*='/c/']",
+      "a[href*='sale'][href*='/c/']",
+      "a[href*='we-made-too-much']"
+    ]
+  },
+  "detail": {
+    "fetch": true,
+    "link_from_list": "product_link",
+    "timeout_ms": 15000
+  },
+  "fetch": {
+    "mode": "playwright",
+    "headless": false,
+    "wait_after_load_ms": 2000,
+    "scroll": {
+      "enabled": true,
+      "wait_selector": "div.product-tile",
+      "max_scrolls": 8
+    }
+  },
+  "throttle": {
+    "delay_min_ms": 1000,
+    "delay_max_ms": 3000
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "site_id": "gucci",
+  "display_name": "Gucci",
+  "brand": "gucci",
+  "base_url": "https://www.gucci.com",
+  "list": {
+    "url": "https://www.gucci.com/int/en/ca/women/ready-to-wear-for-women-c-women-readytowear"
+  },
+  "detail": {
+    "fetch": false
+  },
+  "fetch": {
+    "mode": "playwright",
+    "headless": false,
+    "wait_after_load_ms": 2000,
+    "scroll": {
+      "enabled": true,
+      "max_scrolls": 8
+    },
+    "goto_timeout_ms": 30000,
+    "wait_until": "commit",
+    "stealth": true
+  },
+  "throttle": {
+    "delay_min_ms": 1000,
+    "delay_max_ms": 3000
+  }
+}

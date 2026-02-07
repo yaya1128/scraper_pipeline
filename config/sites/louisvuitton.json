@@ -1,0 +1,49 @@
+{
+  "site_id": "louisvuitton",
+  "display_name": "Louis Vuitton",
+  "brand": "louisvuitton",
+  "base_url": "https://my.louisvuitton.com",
+  "list": {
+    "url": "https://my.louisvuitton.com/eng-my/women/lv-mirage/_/N-tnit7hz",
+    "url_tpl": "https://my.louisvuitton.com/eng-my/women/lv-mirage/_/N-tnit7hz?page={page}",
+    "pagination": {
+      "type": "infinite_scroll",
+      "scroll_until_no_new": true,
+      "scroll_delay_ms": 3000
+    },
+    "selectors": {
+      "product_container": "li.lv-product-list__item",
+      "link": ".lv-product-card__url",
+      "name": ".lv-product-card__name a",
+      "price": ".lv-price .notranslate",
+      "image": ".lv-smart-picture__object"
+    },
+    "product_attributes": {
+      "extract_id_from": "id",
+      "id_pattern": "lv-card-(.*)"
+    }
+  },
+  "detail": { "fetch": false },
+  "fetch": {
+    "mode": "playwright",
+    "headless": false,
+    "stealth": true,
+    "use_chrome": false,
+    "wait_until": "networkidle",
+    "goto_timeout_ms": 60000,
+    "wait_after_load_ms": 8000,
+    "wait_for_selector": "li.lv-product-list__item",
+    "wait_timeout_ms": 45000,
+    "scroll": {
+      "enabled": true,
+      "max_scrolls": 8,
+      "scroll_delay_ms": 3000,
+      "smooth_scroll": true,
+      "scroll_amount": "window.innerHeight"
+    }
+  },
+  "throttle": {
+    "delay_min_ms": 2000,
+    "delay_max_ms": 5000
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "site_id": "prada",
+  "display_name": "Prada",
+  "brand": "prada",
+  "base_url": "https://www.prada.com",
+  "list": {
+    "url": "https://www.prada.com/my/en/womens/ready-to-wear/c/10048MY"
+  },
+  "detail": {
+    "fetch": true
+  },
+  "fetch": {
+    "mode": "playwright",
+    "headless": false,
+    "stealth": true,
+    "wait_after_load_ms": 2000,
+    "goto_timeout_ms": 45000,
+    "wait_until": "commit",
+    "scroll": {
+      "enabled": true,
+      "max_scrolls": 6
+    }
+  },
+  "throttle": {
+    "delay_min_ms": 1000,
+    "delay_max_ms": 3000
+  }
+}

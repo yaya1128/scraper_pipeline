@@ -1,0 +1,34 @@
+{
+  "site_id": "balenciaga",
+  "display_name": "Balenciaga",
+  "brand": "balenciaga",
+  "base_url": "https://www.balenciaga.com",
+  "list": {
+    "url": "https://www.balenciaga.com/en-my/women/ready-to-wear-for-women",
+    "selectors": {
+      "product_container": ".product-tile, .tile, [class*='product-tile'], [class*='ProductTile'], article[class*='tile']",
+      "link": "a[href*='.html']",
+      "name": "h2, h3, .product-name, [class*='product-name'], [class*='name']",
+      "price": "[class*='price'], [itemprop='price'], .price"
+    }
+  },
+  "detail": {
+    "fetch": true,
+    "wait_for_selector": ".c-product__name, [itemprop=\"price\"]"
+  },
+  "fetch": {
+    "mode": "playwright",
+    "headless": true,
+    "wait_after_load_ms": 3000,
+    "wait_for_selector": "a[href*='.html']",
+    "scroll": {
+      "enabled": true,
+      "max_scrolls": 10,
+      "wait_selector": "a[href*='.html']"
+    }
+  },
+  "throttle": {
+    "delay_min_ms": 1000,
+    "delay_max_ms": 3000
+  }
+}

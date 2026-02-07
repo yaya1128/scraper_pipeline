@@ -1,0 +1,28 @@
+{
+  "site_id": "fendi",
+  "display_name": "Fendi",
+  "brand": "fendi",
+  "base_url": "https://www.fendi.com",
+  "list": {
+    "url": "https://www.fendi.com/my-en/woman/ready-to-wear"
+  },
+  "detail": {
+    "fetch": false
+  },
+  "fetch": {
+    "mode": "playwright",
+    "headless": false,
+    "wait_after_load_ms": 2000,
+    "scroll": {
+      "enabled": true,
+      "max_scrolls": 6
+    },
+    "goto_timeout_ms": 30000,
+    "wait_until": "commit",
+    "stealth": true
+  },
+  "throttle": {
+    "delay_min_ms": 1000,
+    "delay_max_ms": 3000
+  }
+}

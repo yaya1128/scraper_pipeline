@@ -1,0 +1,41 @@
+{
+  "site_id": "ysl",
+  "display_name": "YSL",
+  "brand": "ysl",
+  "base_url": "https://www.ysl.com",
+  "list": {
+    "url": "https://www.ysl.com/en-my/ca/shop-women/ready-to-wear",
+    "selectors": {
+      "product_container": "li[id^=\"grid-item-\"]",
+      "link": "a[href*=\"/pr/\"]",
+      "name": "h2[data-qa^=\"plp-product-title-\"]",
+      "price": "span[data-qa^=\"plp-product-price-\"]",
+      "image": "img[data-qa^=\"plp-product-image-\"]"
+    },
+    "product_attributes": {
+      "extract_id_from": "id",
+      "id_pattern": "grid-item-(.*)"
+    }
+  },
+  "detail": {
+    "fetch": true,
+    "timeout_ms": 20000,
+    "wait_after_load_ms": 3000
+  },
+  "fetch": {
+    "mode": "playwright",
+    "headless": true,
+    "wait_after_load_ms": 3000,
+    "scroll": {
+      "enabled": true,
+      "max_scrolls": 6
+    },
+    "wait_for_selector": "li[id^=\"grid-item-\"]",
+    "wait_timeout_ms": 15000,
+    "goto_timeout_ms": 60000
+  },
+  "throttle": {
+    "delay_min_ms": 1000,
+    "delay_max_ms": 3000
+  }
+}

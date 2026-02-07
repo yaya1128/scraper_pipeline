@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+
+# 输出与调试（保留目录结构用 .gitkeep）
+output/*.json
+output/*.html
+output/*.png
+!output/.gitkeep
+debug_html/*/
+!debug_html/.gitkeep
+
+# 系统与编辑器
+.DS_Store
+.Rhistory
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 环境与密钥（若有）
+.env
+.env.local
+*.pem

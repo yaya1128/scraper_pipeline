@@ -1,0 +1,12 @@
+{
+  "site_id": "dior",
+  "display_name": "Dior",
+  "brand": "dior",
+  "base_url": "https://www.dior.com",
+  "list": {
+    "url": "https://www.dior.com/en_my/fashion/womens-fashion/ready-to-wear/all-ready-to-wear"
+  },
+  "detail": { "fetch": false },
+  "fetch": { "mode": "playwright", "headless": true, "wait_after_load_ms": 2000, "scroll": { "enabled": true, "max_scrolls": 6 } },
+  "throttle": { "delay_min_ms": 1000, "delay_max_ms": 3000 }
+}

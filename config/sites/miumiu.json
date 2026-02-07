@@ -1,0 +1,28 @@
+{
+  "site_id": "miumiu",
+  "display_name": "Miu Miu",
+  "brand": "miumiu",
+  "base_url": "https://www.miumiu.com",
+  "list": {
+    "url": "https://www.miumiu.com/my/en/ready-to-wear/c/10216MY"
+  },
+  "detail": {
+    "fetch": true
+  },
+  "fetch": {
+    "mode": "playwright",
+    "headless": false,
+    "stealth": true,
+    "wait_after_load_ms": 2000,
+    "goto_timeout_ms": 45000,
+    "wait_until": "commit",
+    "scroll": {
+      "enabled": true,
+      "max_scrolls": 6
+    }
+  },
+  "throttle": {
+    "delay_min_ms": 1000,
+    "delay_max_ms": 3000
+  }
+}

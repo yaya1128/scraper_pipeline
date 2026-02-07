@@ -1,0 +1,45 @@
+{
+  "site_id": "chanel",
+  "display_name": "Chanel",
+  "brand": "chanel",
+  "base_url": "https://www.chanel.com",
+  "list": {
+    "url": "https://www.chanel.com/my/",
+    "product_urls": [
+      "https://www.chanel.com/my/fashion/p/P81148V63429NG186/jacket-tweed/",
+      "https://www.chanel.com/my/fashion/p/P81222V73640U6375/jacket-tweed/",
+      "https://www.chanel.com/my/fashion/p/P81177V73965U6602/jacket-cotton-tweed/",
+      "https://www.chanel.com/my/fashion/p/P82402C7385894305/jacket-lambskin/",
+      "https://www.chanel.com/my/fashion/p/P81258V73941U7514/jeans-washed-out-denim/",
+      "https://www.chanel.com/my/fashion/p/P82404V73723U6555/jacket-gabardine/",
+      "https://www.chanel.com/my/fashion/p/P82400C73858U6873/jacket-lambskin/",
+      "https://www.chanel.com/my/fashion/p/P81370K11816U7221/cardigan-cashmere/",
+      "https://www.chanel.com/my/fashion/p/P81433K11823U7710/sweater-cotton-mixed-fibres/",
+      "https://www.chanel.com/my/fashion/p/P81430K11779U7821/sweater-cotton/",
+      "https://www.chanel.com/my/fashion/p/P81304K11777AW001/sweater-silk/",
+      "https://www.chanel.com/my/fashion/p/P81378K11812U7550/jacket-silk/",
+      "https://www.chanel.com/my/fashion/p/P81388K11825U7608/long-skirt-silk/",
+      "https://www.chanel.com/my/fashion/p/P81269V74019U6944/long-sleeved-shirt-silk-crepe/",
+      "https://www.chanel.com/my/fashion/p/P81242V73921U7792/trousers-silk/"
+    ]
+  },
+  "detail": {
+    "fetch": true,
+    "timeout_ms": 30000,
+    "wait_after_load_ms": 8000
+  },
+  "fetch": {
+    "mode": "playwright",
+    "headless": true,
+    "wait_after_load_ms": 2000,
+    "scroll": {
+      "enabled": true,
+      "max_scrolls": 6
+    },
+    "goto_timeout_ms": 60000
+  },
+  "throttle": {
+    "delay_min_ms": 1000,
+    "delay_max_ms": 3000
+  }
+}
